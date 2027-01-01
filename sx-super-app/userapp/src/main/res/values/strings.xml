@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_service_description">Optional SX helper. It does not read screen content, passwords, messages, or notifications.</string>
+</resources>

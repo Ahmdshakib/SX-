@@ -1,0 +1,4 @@
+firebase-config.properties
+.gradle/
+**/build/
+local.properties
