@@ -3,11 +3,7 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-val cfg = java.util.Properties().apply {
-    val f = rootProject.file("firebase-config.properties")
-    if (f.exists()) f.inputStream().use { load(it) }
-}
-fun cfg(name: String) = cfg.getProperty(name, "REPLACE_ME")
+fun cfg(name: String) = rootProject.extra[name] as String
 
 android {
     namespace = "com.sx.superapp"
